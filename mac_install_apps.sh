@@ -42,6 +42,7 @@ packages=(
   openssh
   libfido2
   mosh
+  tig
 )
 
 for package in "${packages[@]}"; do
