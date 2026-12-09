@@ -2,7 +2,7 @@
 set -e
 
 apt-get update
-PACKAGES="git zsh tmux ncdu neovim neofetch mc ncdu python3 htop silversearcher-ag rename coreutils fzf tldr lf curl wget build-essential pkg-config mosh"
+PACKAGES="git zsh tmux ncdu neovim neofetch mc ncdu python3 htop silversearcher-ag rename coreutils fzf tldr lf curl wget build-essential pkg-config mosh fail2ban"
 
 for pkg in $PACKAGES; do
   echo "Installing $pkg..."
